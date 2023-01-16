@@ -14,6 +14,7 @@ Welcome to my `jpdoc-task-portfolio` wiki!
 ---|---
 |1| https://github.com/CynthiaPeter/Technical-Writing-Resources
 |2| https://github.com/BolajiAyodeji/awesome-technical-writing
+|3| https://semaphoreci.com/blog/tips-to-write-for-developers
 
 ## How-to videos
 <div align="left">
@@ -23,4 +24,4 @@ Welcome to my `jpdoc-task-portfolio` wiki!
 </div>
 
 ## Contact me:
-- E: [fiyinakinsiku.b@gmail.com](mailto:fiyinakinsiku.b@gmail.com)
+- Email: [fiyinakinsiku.b@gmail.com](mailto:fiyinakinsiku.b@gmail.com)
