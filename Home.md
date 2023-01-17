@@ -1,9 +1,9 @@
 # Table of content
-- [Technical documentation/writing](#technical-documentationwriting)
+- [Technical documentation](#technical-documentation)
 - [Technical writing resources](#technical-writing-resources)
 - [Contact](#contact-me)
 
-# Technical documentation/writing
+# Technical documentation
 Welcome to my `jpdoc-task-portfolio` wiki!
 
 [[https://www.tradeinn.com/f/13921/139213623/minions-hello-bob-large-piggy-bank.jpg|width=100px]]
